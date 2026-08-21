@@ -1,4 +1,3 @@
-package DSA_JAVA;
 
 class test {
     public static void main(String[] args) {
