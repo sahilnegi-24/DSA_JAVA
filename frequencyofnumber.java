@@ -1,4 +1,5 @@
 //problem number 1838
+//array sort
 import java.util.Arrays;
 class frequencyofnumber{
     public static void main(String[] args){
