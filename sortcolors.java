@@ -1,5 +1,5 @@
 //problem number 75        
-// dutch national flag approach
+// dutch national flag approach//
 class sortcolors {
     public static void main(String[] args) {
         int[] nums={1,0,0,1,0,2,0,2,1};
