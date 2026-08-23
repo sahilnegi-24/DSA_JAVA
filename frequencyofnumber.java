@@ -1,6 +1,5 @@
 //problem number 1838
 import java.util.Arrays;
-import java.util.Scanner;
 class frequencyofnumber{
     public static void main(String[] args){
         int [] b={1,5,3,6,7} ;

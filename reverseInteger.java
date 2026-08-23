@@ -1,5 +1,5 @@
 
-class test {
+class reverseInteger{
     public static void main(String[] args) {
         int x = 1000002;
         int rev = 0;
